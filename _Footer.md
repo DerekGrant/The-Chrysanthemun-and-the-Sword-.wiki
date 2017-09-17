@@ -1,0 +1,2 @@
+[第一章 使命————解读日本](https://github.com/DerekGrant/The-Chrysanthemun-and-the-Sword-/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%BD%BF%E5%91%BD%E2%80%94%E2%80%94%E2%80%94%E2%80%94%E8%A7%A3%E8%AF%BB%E6%97%A5%E6%9C%AC)
+[第二章 处于战争中的日本人](https://github.com/DerekGrant/The-Chrysanthemun-and-the-Sword-/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E5%A4%84%E4%BA%8E%E6%88%98%E4%BA%89%E4%B8%AD%E7%9A%84%E6%97%A5%E6%9C%AC%E4%BA%BA)
